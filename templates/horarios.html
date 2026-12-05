@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/horarios.css') }}">
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">SUEÑOS SPORTS</div>
+  <nav>
+    <a href="/suenos">Inicio</a>
+    <a href="/horarios">Horarios</a>
+    <a href="/eventos">Eventos</a>
+    <a href="/admin" class="btn-admin">Admin</a>
+  </nav>
+</div>
+
+<div class="container">
+  <h1>Horarios disponibles</h1>
+
+  <div class="filtros">
+    <button class="active" onclick="filtrar('todos', this)">Todos</button>
+    <button onclick="filtrar('futbol', this)">Futbol</button>
+    <button onclick="filtrar('basquetbol', this)">Basquetbol</button>
+    <button onclick="filtrar('natacion', this)">Natacion</button>
+    <button onclick="filtrar('taekwondo', this)">Taekwondo</button>
+    <button onclick="filtrar('voleibol', this)">Voleibol</button>
+  </div>
+
+  <div id="lista">
+
+    <div class="card-horario" data-cat="futbol">
+      <img src="https://images.unsplash.com/photo-1553778263-73a83bab9b0c?w=300">
+      <div>
+        <h3>⚽ Futbol</h3>
+        <p>Día: Lunes y Miércoles - 17:00-18:30</p>
+        <p>Coach: Javier Morales - $120 MXN</p>
+      </div>
+    </div>
+
+    <div class="card-horario" data-cat="basquetbol">
+      <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=400">
+      <div>
+        <h3>🏀 Basquetbol</h3>
+        <p>Día: Martes y Jueves - 16:00-17:30</p>
+        <p>Coach: Mariana López - $130 MXN</p>
+      </div>
+    </div>
+
+    <div class="card-horario" data-cat="natacion">
+      <img src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=400">
+      <div>
+        <h3>🏊 Natacion</h3>
+        <p>Día: Lunes y Miércoles - 18:00-19:00</p>
+        <p>Coach: Carlos Ruiz - $150 MXN</p>
+      </div>
+    </div>
+
+    <div class="card-horario" data-cat="taekwondo">
+      <img src="https://images.unsplash.com/photo-1555597673-b21d5c935865?w=400">
+      <div>
+        <h3>🥋 Taekwondo</h3>
+        <p>Día: Martes y Jueves - 17:30-18:30</p>
+        <p>Coach: Sofía Kang - $140 MXN</p>
+      </div>
+    </div>
+
+    <div class="card-horario" data-cat="voleibol">
+      <img src="https://images.unsplash.com/photo-1612872087720-bb876e2e67d1?w=400">
+      <div>
+        <h3>🏐 Voleibol</h3>
+        <p>Día: Viernes y Sábado - 10:00-11:30</p>
+        <p>Coach: Andrea Torres - $110 MXN</p>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function filtrar(cat, btn){
+  document.querySelectorAll('.filtros button').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.card-horario').forEach(card=>{
+    if(cat==='todos' || card.dataset.cat===cat) card.style.display='flex';
+    else card.style.display='none';
+  });
+}
+</script>
+
+</body>
+</html>

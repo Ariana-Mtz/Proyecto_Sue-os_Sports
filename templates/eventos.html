@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/eventos.css') }}">
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">SUEÑOS SPORTS</div>
+  <nav>
+    <a href="/suenos">Inicio</a>
+    <a href="/horarios">Horarios</a>
+    <a href="/eventos">Eventos</a>
+    <a href="/admin" class="btn-admin">Admin</a>
+  </nav>
+</div>
+
+<div class="container">
+  <h1>Proximos eventos</h1>
+
+  <div class="grid-eventos">
+
+    <div class="card-evento">
+      <div class="badge">⚽ FÚTBOL</div>
+      <h2>Torneo de Futbol Primavera</h2>
+      <p class="info">🗓️ 15 Mar 2026 • 10:00 AM</p>
+      <p class="info">📍 Estadio Central • Cancha 1</p>
+      <p class="desc">Competencia amistosa para celebrar la llegada de la primavera. Equipos mixtos, categorías sub-18 y adulto.</p>
+      <a href="/evento/1"><button class="btn-detalles">Ver detalles</button></a>
+    </div>
+
+    <div class="card-evento">
+      <div class="badge">🏀 BÁSQUETBOL</div>
+      <h2>Liga de Basquetbol Juvenil</h2>
+      <p class="info">🗓️ 22 Mar 2026 • 4:00 PM</p>
+      <p class="info">📍 Polideportivo Norte • Pista 2</p>
+      <p class="desc">Liga juvenil de 6 semanas. Equipos sub-16 competirán cada sábado.</p>
+      <a href="/evento/2"><button class="btn-detalles">Ver detalles</button></a>
+    </div>
+
+    <div class="card-evento">
+      <div class="badge">🏊 NATACIÓN</div>
+      <h2>Competencia de Natacion Anual</h2>
+      <p class="info">🗓️ 05 Abr 2026 • 9:00 AM</p>
+      <p class="info">📍 Complejo Acuático • Piscina Olímpica</p>
+      <p class="desc">Evento anual de natación con categorías desde juvenil hasta adulto. Carreras de 50m, 100m y relevo 4x50m.</p>
+      <a href="/evento/3"><button class="btn-detalles">Ver detalles</button></a>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

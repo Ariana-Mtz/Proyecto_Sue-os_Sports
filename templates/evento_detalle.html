@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/evento_detalle.css') }}">
+</head>
+<body>
+
+<div class="modal">
+  <div class="modal-header">
+    <div class="logo">⚽ SUEÑOS SPORTS</div>
+    <a href="/eventos"><button class="close">X</button></a>
+  </div>
+
+  <div class="badge-top"><span>FUTBOL</span></div>
+
+  <h1>Torneo de Futbol Primavera</h1>
+
+  <div class="info-row">
+    <div class="info-block">
+      <div class="icon-circle">📅</div>
+      <div><small>Fecha</small><b>15 Mar 2026 • 10:00 AM</b></div>
+    </div>
+    <div class="divider-vertical"></div>
+    <div class="info-block">
+      <div class="icon-circle">📍</div>
+      <div><small>Lugar</small><b>Estadio Central • Cancha 1</b></div>
+    </div>
+  </div>
+
+  <h3 class="section-title">Descripción</h3>
+  <p class="desc-text">
+    Torneo amateur de fútbol 11v11 para celebrar la llegada de la primavera. 32 equipos, partidos de 30 minutos con arbitraje profesional, hidratación y primeros auxilios incluidos. Vive la pasión del fútbol en un ambiente familiar, seguro y competitivo, pensado para fomentar el deporte y la comunidad.
+  </p>
+
+  <div class="grid-bottom">
+    <div>
+      <div class="item-row">
+        <div class="icon-circle">🏆</div>
+        <div>
+          <h4>Premios</h4>
+          <ul>
+            <li>Trofeo + medallas para campeón y subcampeón</li>
+            <li>Premio MVP del torneo</li>
+            <li>Kit deportivo para el equipo ganador</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="item-row">
+        <div class="icon-circle">👥</div>
+        <div>
+          <h4>Categorías</h4>
+          <ul><li>Sub-18</li><li>Adulto</li></ul>
+        </div>
+      </div>
+
+      <div class="item-row">
+        <div class="icon-circle">🏷️</div>
+        <div>
+          <h4>Costo inscripción</h4>
+          <div class="free">Gratis</div>
+          <small>Sin costo. Cupos limitados a 32 equipos.</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="botones">
+    <a href="/eventos" style="flex:1"><button class="btn-cerrar">Cerrar</button></a>
+    <button class="btn-inscribir">Inscribirme al Torneo →</button>
+  </div>
+
+</div>
+
+</body>
+</html>
